@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-06T16:56:17.542Z",
+ "generated": "2026-12-02T06:55:32.958Z",
  "sources": [
   {
    "id": "acep",
    "name": "ACEP Clinical Policies",
    "homepage": "https://www.acep.org/patient-care/clinical-policies",
    "population": "Adult",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 26
   },
   {
@@ -14,7 +14,7 @@
    "name": "ACC/AHA",
    "homepage": "https://www.acc.org/Guidelines",
    "population": "Adult",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 47
   },
   {
@@ -22,7 +22,7 @@
    "name": "DVT / PE",
    "homepage": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/venous-thromboembolism-guidelines",
    "population": "Adult",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 42
   },
   {
@@ -30,7 +30,7 @@
    "name": "Sepsis & Critical Care",
    "homepage": "https://www.sccm.org/clinical-resources/guidelines",
    "population": "Adult",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 26
   },
   {
@@ -38,7 +38,7 @@
    "name": "IDSA / ATS",
    "homepage": "https://www.idsociety.org/practice-guideline/practice-guidelines/",
    "population": "Adult",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 34
   },
   {
@@ -46,7 +46,7 @@
    "name": "Trauma & Surgery (EAST/WSES)",
    "homepage": "https://www.east.org/education-resources/practice-management-guidelines",
    "population": "Adult",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 63
   },
   {
@@ -54,7 +54,7 @@
    "name": "SAEM GRACE",
    "homepage": "https://www.saem.org/publications/grace",
    "population": "Adult",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 9
   },
   {
@@ -62,15 +62,15 @@
    "name": "Neurocritical Care / AAN",
    "homepage": "https://www.aan.com/practice/guidelines",
    "population": "Adult",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
-   "count": 18
+   "lastFetched": "2026-12-02T06:55:32.958Z",
+   "count": 19
   },
   {
    "id": "esc",
    "name": "ESC (European Cardiology)",
    "homepage": "https://www.escardio.org/Guidelines",
    "population": "Adult",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 27
   },
   {
@@ -78,7 +78,7 @@
    "name": "AAP (Pediatrics)",
    "homepage": "https://publications.aap.org/pediatrics/collection/1023/Clinical-Practice-Guidelines",
    "population": "Pediatric",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 20
   },
   {
@@ -86,7 +86,7 @@
    "name": "ACG (GI)",
    "homepage": "https://gi.org/guidelines/",
    "population": "Adult",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 24
   },
   {
@@ -94,7 +94,7 @@
    "name": "Resuscitation (ERC/ILCOR)",
    "homepage": "https://cprguidelines.eu/",
    "population": "Adult",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 22
   },
   {
@@ -102,7 +102,7 @@
    "name": "Toxicology (AACT/EXTRIP)",
    "homepage": "https://www.extrip-workgroup.org/recommendations",
    "population": "Adult",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 8
   },
   {
@@ -110,7 +110,7 @@
    "name": "Nationwide Children's",
    "homepage": "https://www.nationwidechildrens.org/for-medical-professionals/tools-for-your-practice/clinical-pathways",
    "population": "Pediatric",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 103
   },
   {
@@ -118,7 +118,7 @@
    "name": "CHOP",
    "homepage": "https://www.chop.edu/pathways-library",
    "population": "Pediatric",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
+   "lastFetched": "2026-12-02T06:55:32.958Z",
    "count": 189
   },
   {
@@ -6939,15 +6939,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/asthma-inpatient-care-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2026-04-01T00:00:00.000Z",
+     "lastModified": "2026-11-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2026-04-01T00:00:00.000Z",
+   "lastPublished": "2026-11-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "4d86a2245a06",
+   "fingerprint": "bd931ab84b34",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2026-12-02T06:55:32.958Z"
   },
   {
    "id": "chop:asthma-acute-primary-care-clinical-pathway",
@@ -7136,15 +7136,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/atopic-dermatitis-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2023-01-01T00:00:00.000Z",
+     "lastModified": "2026-11-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2023-01-01T00:00:00.000Z",
+   "lastPublished": "2026-11-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "da7b8ac6280f",
+   "fingerprint": "883d3e5701b5",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2026-12-02T06:55:32.958Z"
   },
   {
    "id": "esc:ehw210",
@@ -20032,15 +20032,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/suspected-measles-exposure-infection-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2026-10-01T00:00:00.000Z",
+     "lastModified": "2026-11-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2026-10-01T00:00:00.000Z",
+   "lastPublished": "2026-11-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "1b3dfb0f56e7",
+   "fingerprint": "1b00c4632e67",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2026-12-02T06:55:32.958Z"
   },
   {
    "id": "chop:meningitis-clinical-pathway",
@@ -21953,6 +21953,12 @@
    "emRelevant": true,
    "sourceUrl": "https://doi.org/10.1097/ta.0000000000001209",
    "documents": [
+    {
+     "url": "https://journals.lww.com/jtrauma/Fulltext/2016/11000/Pain_management_for_blunt_thoracic_trauma__A_joint.20.aspx",
+     "label": "Free full text",
+     "lastModified": "2016-11-01T00:00:00.000Z",
+     "size": null
+    },
     {
      "url": "https://doi.org/10.1097/ta.0000000000001209",
      "label": "Journal article (J Trauma Acute Care Surg)",
@@ -39530,15 +39536,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/congenital-muscular-torticollis-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": null,
+     "lastModified": "2026-11-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": null,
+   "lastPublished": "2026-11-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "162b9e0526c3",
+   "fingerprint": "18ff27c9f433",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2026-12-02T06:55:32.958Z"
   },
   {
    "id": "chop:toxic-ingestion-clinical-pathway",
@@ -39894,6 +39900,38 @@
    "fingerprint": "bb96bea10d05",
    "firstSeen": "2026-11-06T15:56:36.126Z",
    "lastChanged": "2026-11-06T15:56:36.126Z"
+  },
+  {
+   "id": "neuro:s12028-026-02601-4",
+   "source": "neuro",
+   "title": "Treatment of Antithrombotic-Associated Intracranial Hemorrhage in Adults",
+   "summary": "Antithrombotic-associated intracranial hemorrhage (ICH) is a life-threatening condition, and rapid treatment in the setting of antithrombotic agents may limit hematoma expansion and improve outcomes. This focused update evaluated the available evidence after publication of the 2016 guidelines. Methods The Neurocritical Care Society, in conjunction with the Society of Critical Care Medicine, generated five…",
+   "category": "Neurology",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://doi.org/10.1007/s12028-026-02601-4",
+   "documents": [
+    {
+     "url": "https://doi.org/10.1007/s12028-026-02601-4",
+     "label": "Journal article (Neurocrit Care)",
+     "lastModified": "2026-09-24T00:00:00.000Z",
+     "size": null
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42786382/",
+     "label": "PubMed abstract",
+     "lastModified": "2026-09-24T00:00:00.000Z",
+     "size": null
+    }
+   ],
+   "lastPublished": "2026-09-24T00:00:00.000Z",
+   "population": "Adult",
+   "publishedIn": "Neurocrit Care",
+   "versionKey": "10.1007/s12028-026-02601-4",
+   "fullTitle": "Treatment of Antithrombotic-Associated Intracranial Hemorrhage in Adults: A Focused Guideline Update from the Neurocritical Care Society and the Society of Critical Care Medicine",
+   "fingerprint": "c9c63032548e",
+   "firstSeen": "2026-12-02T06:55:32.958Z",
+   "lastChanged": "2026-12-02T06:55:32.958Z"
   },
   {
    "id": "aliem:72865",
