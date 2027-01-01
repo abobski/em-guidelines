@@ -1,6 +1,193 @@
 {
  "runs": [
   {
+   "date": "2027-01-01T17:24:15.656Z",
+   "added": [
+    {
+     "id": "acc-aha:j-jacc-2026-10-060",
+     "title": "Hypertrophic Cardiomyopathy [Reaffirmed] (2026)"
+    },
+    {
+     "id": "acc-aha:j-jacc-2026-08-038",
+     "title": "Primary Prevention of Cardiovascular Disease (2026)"
+    },
+    {
+     "id": "acc-aha:str-0000000000000541",
+     "title": "Spontaneous Intracerebral Hemorrhage (2026 AHA)"
+    },
+    {
+     "id": "vte:j-jtha-2026-12-005",
+     "title": "Expert Consensus on Multigene Panel Testing for Thrombophilia in Venous Thromboembolism: Communication from the SSC of the ISTH"
+    },
+    {
+     "id": "vte:j-chest-2026-11-048",
+     "title": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy"
+    },
+    {
+     "id": "idsa:ciaa1215",
+     "title": "Lyme Disease (2020)"
+    },
+    {
+     "id": "trauma:ta-0000000000005245",
+     "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients"
+    },
+    {
+     "id": "trauma:ta-0000000000005269",
+     "title": "An adapted American College of Cardiology and American Heart Association guideline for preoperative echocardiogram identifies trauma patients at highest risk of perioperative cardiac events after urgent orthopedic and spine surgery"
+    },
+    {
+     "id": "esc:ehag1024",
+     "title": "Cardiovascular disease and chronic kidney disease and novel therapeutic targets in hypertension"
+    },
+    {
+     "id": "gi:ajg-0000000000004258",
+     "title": "ACG Clinical Guideline: Immune Checkpoint Inhibitor Gastrointestinal, Hepatic, and Pancreatic Toxicity"
+    },
+    {
+     "id": "chop:central-diabetes-insipidus-arginine-vasopressin-deficiency-clinical-pathway",
+     "title": "Diabetes Insipidus (DI), Central, Also Known as Arginine Vasopressin Deficiency (AVP-D)"
+    },
+    {
+     "id": "chop:hypoglycemia-greater-than-48-hrs-after-birth-clinical-pathway",
+     "title": "Hypoglycemia > 48 hrs After Birth"
+    },
+    {
+     "id": "chop:intrathecal-baclofen-pump-related-overdose-or-withdrawal-clinical-pathway",
+     "title": "Intrathecal Baclofen Pump-Related Overdose or Withdrawal"
+    },
+    {
+     "id": "chop:neonatal-encephalopathy-suspected-hypoxic-ischemic-encephalopathy-clinical-pathway",
+     "title": "Neonatal Encephalopathy/Suspected Hypoxic-Ischemic Encephalopathy (HIE)"
+    },
+    {
+     "id": "rebelem:22221",
+     "title": "MDCalc Wars — Suicide Screening in the ED: ED-SAFE PSS-3 vs. C-SSRS"
+    },
+    {
+     "id": "rebelem:22013",
+     "title": "REBEL Core Cast: When Metformin Turns Toxic — Metformin-Associated Lactic Acidosis"
+    },
+    {
+     "id": "rebelem:21822",
+     "title": "Epinephrine in Pre-Hospital Trauma – Helpful or Harmful?"
+    },
+    {
+     "id": "rebelem:22151",
+     "title": "REBEL MIND – Adaptive Archetypes: Part 2"
+    },
+    {
+     "id": "rebelem:22036",
+     "title": "MDCalc Wars — Pharyngitis: Centor vs. FeverPAIN — Which Score Gets It Right?"
+    },
+    {
+     "id": "rebelem:21665",
+     "title": "Clinical Conundrum — Does Panscanning Stable Trauma Patients Improve Outcomes?"
+    },
+    {
+     "id": "rebelem:21813",
+     "title": "Targeted Mild Hypercapnia and Right Ventricular Function After OHCA"
+    },
+    {
+     "id": "rebelem:21975",
+     "title": "BICARICU-2: Should We Be Giving Bicarbonate in Septic Shock with Severe Metabolic Acidosis?"
+    },
+    {
+     "id": "rebelem:22025",
+     "title": "REBEL MIND – Adaptive Archetypes: Part 1"
+    }
+   ],
+   "updated": [
+    {
+     "id": "chop:anaphylaxis-clinical-pathway",
+     "title": "Anaphylaxis"
+    },
+    {
+     "id": "chop:brief-resolved-unexplained-event-clinical-pathway",
+     "title": "Brief Resolved Unexplained Event (BRUE)"
+    },
+    {
+     "id": "chop:bronchiolitis-inpatient-treatment-clinical-pathway",
+     "title": "Bronchiolitis"
+    },
+    {
+     "id": "chop:chest-pain-clinical-pathway",
+     "title": "Chest Pain"
+    },
+    {
+     "id": "chop:suspected-long-bone-open-fracture-clinical-pathway",
+     "title": "Fracture, Extremity, Open Long Bone"
+    },
+    {
+     "id": "chop:laceration-clinical-pathway",
+     "title": "Laceration"
+    },
+    {
+     "id": "chop:lipid-screening-clinical-pathway",
+     "title": "Lipid Screening"
+    },
+    {
+     "id": "chop:pancreatitis-clinical-pathway",
+     "title": "Pancreatitis"
+    },
+    {
+     "id": "chop:pharyngitis-clinical-pathway",
+     "title": "Pharyngitis, Peritonsillar Abscess (PTA) Primary Care"
+    },
+    {
+     "id": "chop:sexually-transmitted-infections-sti-adolescents-emergency-primary-care-clinical-pathway",
+     "title": "Sexually Transmitted Infections (STI) in Adolescents"
+    },
+    {
+     "id": "chop:trauma-resuscitation-clinical-pathway",
+     "title": "Trauma Resuscitation"
+    }
+   ],
+   "removed": [
+    {
+     "id": "acc-aha:j-jacc-2024-02-014",
+     "title": "Hypertrophic Cardiomyopathy (2024)"
+    },
+    {
+     "id": "acc-aha:j-jacc-2013-11-003",
+     "title": "Lifestyle Management to Reduce Cardiovascular Risk (2013)"
+    },
+    {
+     "id": "acc-aha:j-jacc-2011-02-005",
+     "title": "Prevention of Cardiovascular Disease in Women—2011 Update"
+    },
+    {
+     "id": "acc-aha:j-jacc-2019-03-010",
+     "title": "Primary Prevention of Cardiovascular Disease (2019)"
+    },
+    {
+     "id": "acc-aha:str-0000000000000407",
+     "title": "Spontaneous Intracerebral Hemorrhage (2022 AHA)"
+    },
+    {
+     "id": "idsa:ciab049",
+     "title": "Lyme Disease (2020)"
+    },
+    {
+     "id": "chop:central-diabetes-insipidus-clinical-pathway",
+     "title": "Central Diabetes Insipidus (DI)/Arginine Vasopressin Deficiency (AVP-D)"
+    },
+    {
+     "id": "chop:persistent-hypoglycemia-newborn-niicu-clinical-pathway",
+     "title": "Hypoglycemia, Persistent, Newborn"
+    },
+    {
+     "id": "chop:therapeutic-hypothermia-hypoxic-ischemic-encephalopathy-hie-clinical-pathway",
+     "title": "Hypoxic-Ischemic Encephalopathy (HIE)"
+    }
+   ],
+   "errors": [
+    {
+     "source": "aliem",
+     "error": "HTTP 403"
+    }
+   ]
+  },
+  {
    "date": "2026-12-02T06:55:32.958Z",
    "added": [
     {

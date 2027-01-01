@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T06:55:32.958Z",
+ "generated": "2027-01-01T17:24:15.656Z",
  "sources": [
   {
    "id": "acep",
    "name": "ACEP Clinical Policies",
    "homepage": "https://www.acep.org/patient-care/clinical-policies",
    "population": "Adult",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
+   "lastFetched": "2027-01-01T17:24:15.656Z",
    "count": 26
   },
   {
@@ -14,23 +14,23 @@
    "name": "ACC/AHA",
    "homepage": "https://www.acc.org/Guidelines",
    "population": "Adult",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
-   "count": 47
+   "lastFetched": "2027-01-01T17:24:15.656Z",
+   "count": 45
   },
   {
    "id": "vte",
    "name": "DVT / PE",
    "homepage": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/venous-thromboembolism-guidelines",
    "population": "Adult",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
-   "count": 42
+   "lastFetched": "2027-01-01T17:24:15.656Z",
+   "count": 44
   },
   {
    "id": "sccm",
    "name": "Sepsis & Critical Care",
    "homepage": "https://www.sccm.org/clinical-resources/guidelines",
    "population": "Adult",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
+   "lastFetched": "2027-01-01T17:24:15.656Z",
    "count": 26
   },
   {
@@ -38,7 +38,7 @@
    "name": "IDSA / ATS",
    "homepage": "https://www.idsociety.org/practice-guideline/practice-guidelines/",
    "population": "Adult",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
+   "lastFetched": "2027-01-01T17:24:15.656Z",
    "count": 34
   },
   {
@@ -46,15 +46,15 @@
    "name": "Trauma & Surgery (EAST/WSES)",
    "homepage": "https://www.east.org/education-resources/practice-management-guidelines",
    "population": "Adult",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
-   "count": 63
+   "lastFetched": "2027-01-01T17:24:15.656Z",
+   "count": 65
   },
   {
    "id": "saem",
    "name": "SAEM GRACE",
    "homepage": "https://www.saem.org/publications/grace",
    "population": "Adult",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
+   "lastFetched": "2027-01-01T17:24:15.656Z",
    "count": 9
   },
   {
@@ -62,7 +62,7 @@
    "name": "Neurocritical Care / AAN",
    "homepage": "https://www.aan.com/practice/guidelines",
    "population": "Adult",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
+   "lastFetched": "2027-01-01T17:24:15.656Z",
    "count": 19
   },
   {
@@ -70,15 +70,15 @@
    "name": "ESC (European Cardiology)",
    "homepage": "https://www.escardio.org/Guidelines",
    "population": "Adult",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
-   "count": 27
+   "lastFetched": "2027-01-01T17:24:15.656Z",
+   "count": 28
   },
   {
    "id": "aap",
    "name": "AAP (Pediatrics)",
    "homepage": "https://publications.aap.org/pediatrics/collection/1023/Clinical-Practice-Guidelines",
    "population": "Pediatric",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
+   "lastFetched": "2027-01-01T17:24:15.656Z",
    "count": 20
   },
   {
@@ -86,15 +86,15 @@
    "name": "ACG (GI)",
    "homepage": "https://gi.org/guidelines/",
    "population": "Adult",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
-   "count": 24
+   "lastFetched": "2027-01-01T17:24:15.656Z",
+   "count": 25
   },
   {
    "id": "resus",
    "name": "Resuscitation (ERC/ILCOR)",
    "homepage": "https://cprguidelines.eu/",
    "population": "Adult",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
+   "lastFetched": "2027-01-01T17:24:15.656Z",
    "count": 22
   },
   {
@@ -102,7 +102,7 @@
    "name": "Toxicology (AACT/EXTRIP)",
    "homepage": "https://www.extrip-workgroup.org/recommendations",
    "population": "Adult",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
+   "lastFetched": "2027-01-01T17:24:15.656Z",
    "count": 8
   },
   {
@@ -110,7 +110,7 @@
    "name": "Nationwide Children's",
    "homepage": "https://www.nationwidechildrens.org/for-medical-professionals/tools-for-your-practice/clinical-pathways",
    "population": "Pediatric",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
+   "lastFetched": "2027-01-01T17:24:15.656Z",
    "count": 103
   },
   {
@@ -118,8 +118,8 @@
    "name": "CHOP",
    "homepage": "https://www.chop.edu/pathways-library",
    "population": "Pediatric",
-   "lastFetched": "2026-12-02T06:55:32.958Z",
-   "count": 189
+   "lastFetched": "2027-01-01T17:24:15.656Z",
+   "count": 190
   },
   {
    "id": "rebelem",
@@ -127,8 +127,8 @@
    "homepage": "https://rebelem.com/",
    "population": null,
    "kind": "discussion",
-   "lastFetched": "2026-11-06T16:56:17.542Z",
-   "count": 551
+   "lastFetched": "2027-01-01T17:24:15.656Z",
+   "count": 560
   },
   {
    "id": "aliem",
@@ -1633,6 +1633,37 @@
    "lastChanged": "2026-11-06T14:55:51.502Z"
   },
   {
+   "id": "gi:ajg-0000000000004258",
+   "source": "gi",
+   "title": "ACG Clinical Guideline: Immune Checkpoint Inhibitor Gastrointestinal, Hepatic, and Pancreatic Toxicity",
+   "summary": "A seismic change in oncologic care occurred with the introduction of immune checkpoint inhibitor (ICI) therapy. However, the use of ICIs is limited by immune-related adverse events (irAEs). This guideline aims to inform the evidence-based management of ICI-induced gastrointestinal, hepatic, and pancreatic toxicities. Enterocolitis and hepatic toxicities are frequent irAEs. Hyperlipasemia is observed in a notable…",
+   "category": "Toxicology",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://doi.org/10.14309/ajg.0000000000004258",
+   "documents": [
+    {
+     "url": "https://doi.org/10.14309/ajg.0000000000004258",
+     "label": "Journal article (Am J Gastroenterol)",
+     "lastModified": "2026-12-30T00:00:00.000Z",
+     "size": null
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43255278/",
+     "label": "PubMed abstract",
+     "lastModified": "2026-12-30T00:00:00.000Z",
+     "size": null
+    }
+   ],
+   "lastPublished": "2026-12-30T00:00:00.000Z",
+   "population": "Adult",
+   "publishedIn": "Am J Gastroenterol",
+   "versionKey": "10.14309/ajg.0000000000004258",
+   "fingerprint": "cf5d29968a8f",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
+  },
+  {
    "id": "gi:ajg-2016-41",
    "source": "gi",
    "title": "ACG Clinical Guideline: Management of Patients With Acute Lower Gastrointestinal Bleeding",
@@ -1711,6 +1742,12 @@
    "emRelevant": true,
    "sourceUrl": "https://doi.org/10.14309/ajg.0000000000004186",
    "documents": [
+    {
+     "url": "https://europepmc.org/articles/PMC13836221",
+     "label": "Free full text",
+     "lastModified": "2026-10-05T00:00:00.000Z",
+     "size": null
+    },
     {
      "url": "https://doi.org/10.14309/ajg.0000000000004186",
      "label": "Journal article (Am J Gastroenterol)",
@@ -5814,6 +5851,37 @@
    "lastChanged": "2026-11-06T15:56:36.126Z"
   },
   {
+   "id": "trauma:ta-0000000000005269",
+   "source": "trauma",
+   "title": "An adapted American College of Cardiology and American Heart Association guideline for preoperative echocardiogram identifies trauma patients at highest risk of perioperative cardiac events after urgent orthopedic and spine surgery",
+   "summary": "Transthoracic echocardiography (TTE) is widely used for preoperative risk assessment in patients with urgent orthopedic and spine injuries but may contribute to costly delays in care with limited value. We evaluated the impact of the 2024 American College of Cardiology and American Heart Association (ACC/AHA) guidelines for perioperative risk assessment, adapted for a trauma population. Methods We adapted the…",
+   "category": "Trauma & Orthopedics",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://doi.org/10.1097/ta.0000000000005269",
+   "documents": [
+    {
+     "url": "https://doi.org/10.1097/ta.0000000000005269",
+     "label": "Journal article (J Trauma Acute Care Surg)",
+     "lastModified": "2026-12-09T00:00:00.000Z",
+     "size": null
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43159220/",
+     "label": "PubMed abstract",
+     "lastModified": "2026-12-09T00:00:00.000Z",
+     "size": null
+    }
+   ],
+   "lastPublished": "2026-12-09T00:00:00.000Z",
+   "population": "Adult",
+   "publishedIn": "J Trauma Acute Care Surg",
+   "versionKey": "10.1097/ta.0000000000005269",
+   "fingerprint": "4114ff2b1866",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
+  },
+  {
    "id": "trauma:ta-0000000000004931",
    "source": "trauma",
    "title": "An American College of Surgeons Committee on Trauma Stop the Bleed guideline on the use of improvised tourniquets for trauma patients with life-threatening extremity hemorrhage 2025",
@@ -5944,15 +6012,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/anaphylaxis-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2026-07-01T00:00:00.000Z",
+     "lastModified": "2026-12-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2026-07-01T00:00:00.000Z",
+   "lastPublished": "2026-12-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "c726807425a8",
+   "fingerprint": "a2996db2faba",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "rebelem:15726",
@@ -6722,7 +6790,7 @@
    "id": "idsa:aamag577",
    "source": "idsa",
    "title": "As-needed inhaled corticosteroids in asthma",
-   "summary": "Inhaled corticosteroid (ICS)-containing reliever therapy has demonstrated efficacy in improving asthma outcomes when compared to short-acting beta2-agonists (SABA) alone but remains underutilized. The purpose of this guideline is to provide recommendations surrounding the use of combination ICS-formoterol or ICS+SABA (in combination or separate inhalers) as reliever therapy across the asthma severity spectrum in…",
+   "summary": "Inhaled corticosteroid (ICS)-containing reliever therapy has demonstrated efficacy in improving asthma outcomes when compared to short-acting β2-agonists (SABA) alone but remains underutilized. The purpose of this guideline is to provide recommendations surrounding the use of combination ICS-formoterol or ICS + SABA (in combination or separate inhalers) as reliever therapy across the asthma severity spectrum in…",
    "category": "Respiratory",
    "settings": [],
    "emRelevant": true,
@@ -6731,21 +6799,21 @@
     {
      "url": "https://doi.org/10.1093/ajrccm/aamag577",
      "label": "Journal article (Am J Respir Crit Care Med)",
-     "lastModified": "2026-11-03T00:00:00.000Z",
+     "lastModified": "2027-01-01T00:00:00.000Z",
      "size": null
     },
     {
      "url": "https://pubmed.ncbi.nlm.nih.gov/42974958/",
      "label": "PubMed abstract",
-     "lastModified": "2026-11-03T00:00:00.000Z",
+     "lastModified": "2027-01-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2026-11-03T00:00:00.000Z",
+   "lastPublished": "2027-01-01T00:00:00.000Z",
    "population": "Adult",
    "publishedIn": "Am J Respir Crit Care Med",
    "versionKey": "10.1093/ajrccm/aamag577",
-   "fullTitle": "As-needed inhaled corticosteroids in asthma: an Official American Thoracic Society clinical practice guideline",
+   "fullTitle": "As-needed inhaled corticosteroids in asthma: an official American Thoracic Society Clinical Practice Guideline",
    "fingerprint": "43a829ecda56",
    "firstSeen": "2026-11-05T06:56:34.517Z",
    "lastChanged": "2026-11-06T14:55:51.502Z"
@@ -7744,6 +7812,34 @@
    "lastChanged": "2026-11-06T15:56:36.126Z"
   },
   {
+   "id": "rebelem:21975",
+   "source": "rebelem",
+   "title": "BICARICU-2: Should We Be Giving Bicarbonate in Septic Shock with Severe Metabolic Acidosis?",
+   "summary": "Medical providers have debated whether sodium bicarbonate should be used to correct this acidosis. The theorized physiological benefit is straight forward: raise the pH, improve hemodynamics, and stabilize the patient. The earlier BICARICU‑1 trial suggested a possible benefit in patients with severe acidosis and AKI. The authors of the BICARICU-2 trial sought to further investigate this…",
+   "category": "Resuscitation & Critical Care",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://rebelem.com/bicaricu2/",
+   "documents": [
+    {
+     "url": "https://rebelem.com/bicaricu2/",
+     "label": "RebelEM post",
+     "lastModified": "2026-11-09T07:00:03.000Z",
+     "size": null,
+     "access": "free"
+    }
+   ],
+   "lastPublished": "2026-11-09T07:00:03.000Z",
+   "population": null,
+   "versionKey": "wp:21975",
+   "kind": "discussion",
+   "wpId": 21975,
+   "wpApi": "https://rebelem.com/wp-json/wp/v2/posts",
+   "fingerprint": "1817368c61d6",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
+  },
+  {
    "id": "trauma:s13017-021-00369-w",
    "source": "trauma",
    "title": "Bile duct injury during cholecystectomy (2020)",
@@ -8102,7 +8198,7 @@
    "id": "chop:brief-resolved-unexplained-event-clinical-pathway",
    "source": "chop",
    "title": "Brief Resolved Unexplained Event (BRUE)",
-   "summary": "Emergency Department and Inpatient Pathway for Evaluation of Infants with a Brief, Resolved, Unexplained Event (BRUE)",
+   "summary": "Emergency Department and Inpatient Pathway for Evaluation of Infants with a Brief, Resolved, Unexplained Event (BRUE) Goals and Metrics",
    "category": "Respiratory",
    "settings": [
     "ED",
@@ -8114,15 +8210,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/brief-resolved-unexplained-event-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2024-02-01T00:00:00.000Z",
+     "lastModified": "2026-12-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2024-02-01T00:00:00.000Z",
+   "lastPublished": "2026-12-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "5f539a9bffbf",
+   "fingerprint": "e2d4e69e4a37",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "aap:peds-2016-0590",
@@ -8270,15 +8366,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/bronchiolitis-inpatient-treatment-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2025-08-01T00:00:00.000Z",
+     "lastModified": "2026-12-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2025-08-01T00:00:00.000Z",
+   "lastPublished": "2026-12-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "bf49a0f6eb6a",
+   "fingerprint": "e18330b5bf52",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "nch:ed-brue",
@@ -8495,6 +8591,38 @@
    "fingerprint": "53f9faa99e81",
    "firstSeen": "2026-11-05T06:43:28.444Z",
    "lastChanged": "2026-11-06T14:55:51.502Z"
+  },
+  {
+   "id": "esc:ehag1024",
+   "source": "esc",
+   "title": "Cardiovascular disease and chronic kidney disease and novel therapeutic targets in hypertension",
+   "summary": "Eur Heart J, 2026",
+   "category": "Cardiology",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://doi.org/10.1093/eurheartj/ehag1024",
+   "documents": [
+    {
+     "url": "https://doi.org/10.1093/eurheartj/ehag1024",
+     "label": "Journal article (Eur Heart J)",
+     "lastModified": "2026-12-01T00:00:00.000Z",
+     "size": null
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43223309/",
+     "label": "PubMed abstract",
+     "lastModified": "2026-12-01T00:00:00.000Z",
+     "size": null
+    }
+   ],
+   "lastPublished": "2026-12-01T00:00:00.000Z",
+   "population": "Adult",
+   "publishedIn": "Eur Heart J",
+   "versionKey": "10.1093/eurheartj/ehag1024",
+   "fullTitle": "ESC Guidelines for the management of cardiovascular disease and chronic kidney disease and novel therapeutic targets in hypertension",
+   "fingerprint": "fb6712e4bd79",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "vte:ehaa019",
@@ -8811,31 +8939,6 @@
    "lastChanged": "2026-11-05T06:43:28.444Z"
   },
   {
-   "id": "chop:central-diabetes-insipidus-clinical-pathway",
-   "source": "chop",
-   "title": "Central Diabetes Insipidus (DI)/Arginine Vasopressin Deficiency (AVP-D)",
-   "summary": "PICU Clinical Pathway for Known or Suspected Central Diabetes Insipidus (DI),",
-   "category": "Endocrine & Metabolic",
-   "settings": [
-    "ICU"
-   ],
-   "emRelevant": false,
-   "sourceUrl": "https://www.chop.edu/clinical-pathway/central-diabetes-insipidus-clinical-pathway",
-   "documents": [
-    {
-     "url": "https://www.chop.edu/clinical-pathway/central-diabetes-insipidus-clinical-pathway",
-     "label": "Pathway (web)",
-     "lastModified": "2024-06-01T00:00:00.000Z",
-     "size": null
-    }
-   ],
-   "lastPublished": "2024-06-01T00:00:00.000Z",
-   "population": "Pediatric",
-   "fingerprint": "1e2b5415b1f3",
-   "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
-  },
-  {
    "id": "chop:cervical-spine-injury-blunt-trauma-clinical-pathway",
    "source": "chop",
    "title": "Cervical Spine Injury",
@@ -9021,15 +9124,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/chest-pain-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2025-07-01T00:00:00.000Z",
+     "lastModified": "2026-12-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2025-07-01T00:00:00.000Z",
+   "lastPublished": "2026-12-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "61428bf1deaa",
+   "fingerprint": "af291ec1b8a1",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "acc-aha:j-jacc-2021-07-053",
@@ -9206,6 +9309,34 @@
    "fingerprint": "fb3bee1319be",
    "firstSeen": "2026-11-06T15:56:36.126Z",
    "lastChanged": "2026-11-06T15:56:36.126Z"
+  },
+  {
+   "id": "rebelem:21665",
+   "source": "rebelem",
+   "title": "Clinical Conundrum — Does Panscanning Stable Trauma Patients Improve Outcomes?",
+   "summary": "Routine “panscanning” for stable blunt trauma patients doesn’t improve outcomes but increases radiation and slows patient flow. This post reviews key evidence, including the REACT-2 trial, arguing that selective CT imaging remains the safer, more efficient approach.",
+   "category": "Trauma & Orthopedics",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://rebelem.com/clinical-conundrum-does-panscanning-stable-trauma-patients-improve-outcomes/",
+   "documents": [
+    {
+     "url": "https://rebelem.com/clinical-conundrum-does-panscanning-stable-trauma-patients-improve-outcomes/",
+     "label": "RebelEM post",
+     "lastModified": "2026-11-23T07:00:47.000Z",
+     "size": null,
+     "access": "free"
+    }
+   ],
+   "lastPublished": "2026-11-23T07:00:47.000Z",
+   "population": null,
+   "versionKey": "wp:21665",
+   "kind": "discussion",
+   "wpId": 21665,
+   "wpApi": "https://rebelem.com/wp-json/wp/v2/posts",
+   "fingerprint": "5c679f613255",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "rebelem:21296",
@@ -11584,6 +11715,31 @@
    "lastChanged": "2026-11-06T15:56:36.126Z"
   },
   {
+   "id": "chop:central-diabetes-insipidus-arginine-vasopressin-deficiency-clinical-pathway",
+   "source": "chop",
+   "title": "Diabetes Insipidus (DI), Central, Also Known as Arginine Vasopressin Deficiency (AVP-D)",
+   "summary": "PICU Clinical Pathway for Known or Suspected Central Diabetes Insipidus (DI)",
+   "category": "Endocrine & Metabolic",
+   "settings": [
+    "ICU"
+   ],
+   "emRelevant": false,
+   "sourceUrl": "https://www.chop.edu/clinical-pathway/central-diabetes-insipidus-arginine-vasopressin-deficiency-clinical-pathway",
+   "documents": [
+    {
+     "url": "https://www.chop.edu/clinical-pathway/central-diabetes-insipidus-arginine-vasopressin-deficiency-clinical-pathway",
+     "label": "Pathway (web)",
+     "lastModified": "2026-12-01T00:00:00.000Z",
+     "size": null
+    }
+   ],
+   "lastPublished": "2026-12-01T00:00:00.000Z",
+   "population": "Pediatric",
+   "fingerprint": "735be4a0a320",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
+  },
+  {
    "id": "chop:diabetes-mellitus-and-acute-illness-or-ketosis-without-acidosis-clinical-pathway",
    "source": "chop",
    "title": "Diabetes Mellitus (DM) and Acute Illness or Ketosis without Acidosis",
@@ -12769,6 +12925,44 @@
    "lastChanged": "2026-11-06T14:55:51.502Z"
   },
   {
+   "id": "trauma:ta-0000000000005245",
+   "source": "trauma",
+   "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients",
+   "summary": "Disclaimer These guidelines are intended for educational use to build the knowledge of physicians and other health professionals in assessing the conditions and managing the treatment of patients undergoing extracorporeal life support (ECLS)/ECMO and describe what is believed to be useful and safe practice for ECLS and ECMO. The aim of clinical guidelines was to help clinicians make informed decisions about their…",
+   "category": "Trauma & Orthopedics",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://doi.org/10.1097/ta.0000000000005245",
+   "documents": [
+    {
+     "url": "https://europepmc.org/articles/PMC13885727",
+     "label": "Free full text",
+     "lastModified": "2026-12-15T00:00:00.000Z",
+     "size": null
+    },
+    {
+     "url": "https://doi.org/10.1097/ta.0000000000005245",
+     "label": "Journal article (J Trauma Acute Care Surg)",
+     "lastModified": "2026-12-15T00:00:00.000Z",
+     "size": null
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43191224/",
+     "label": "PubMed abstract",
+     "lastModified": "2026-12-15T00:00:00.000Z",
+     "size": null
+    }
+   ],
+   "lastPublished": "2026-12-15T00:00:00.000Z",
+   "population": "Adult",
+   "publishedIn": "J Trauma Acute Care Surg",
+   "versionKey": "10.1097/ta.0000000000005245",
+   "fullTitle": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery",
+   "fingerprint": "41dadfb671ac",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
+  },
+  {
    "id": "aliem:73684",
    "source": "aliem",
    "title": "EM Match Advice 39: Mailbag Q&A as a Mid-Interview Season Check-In",
@@ -13315,6 +13509,34 @@
    "fingerprint": "d73f8335854e",
    "firstSeen": "2026-11-05T06:56:34.517Z",
    "lastChanged": "2026-11-06T14:55:51.502Z"
+  },
+  {
+   "id": "rebelem:21822",
+   "source": "rebelem",
+   "title": "Epinephrine in Pre-Hospital Trauma – Helpful or Harmful?",
+   "summary": "Does epinephrine improve survival in traumatic cardiac arrest? This review examines the role of prehospital epinephrine in traumatic cardiac arrest and its association with survival to hospital discharge, including outcomes in patients with blunt and penetrating trauma.",
+   "category": "Trauma & Orthopedics",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://rebelem.com/epi-in-trauma/",
+   "documents": [
+    {
+     "url": "https://rebelem.com/epi-in-trauma/",
+     "label": "RebelEM post",
+     "lastModified": "2026-12-14T07:00:37.000Z",
+     "size": null,
+     "access": "free"
+    }
+   ],
+   "lastPublished": "2026-12-14T07:00:37.000Z",
+   "population": null,
+   "versionKey": "wp:21822",
+   "kind": "discussion",
+   "wpId": 21822,
+   "wpApi": "https://rebelem.com/wp-json/wp/v2/posts",
+   "fingerprint": "a0ec098f0e7f",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "nch:epistaxis-nasal-foreign-body",
@@ -14162,6 +14384,37 @@
    "lastChanged": "2026-11-06T14:55:51.502Z"
   },
   {
+   "id": "vte:j-jtha-2026-12-005",
+   "source": "vte",
+   "title": "Expert Consensus on Multigene Panel Testing for Thrombophilia in Venous Thromboembolism: Communication from the SSC of the ISTH",
+   "summary": "Venous thromboembolism is a common multifactorial disease with a substantial heritable component. Conventional testing for inherited thrombophilia is limited to five established thrombophilias: deficiencies of antithrombin, protein C, and protein S, and the factor V Leiden and prothrombin G20210A variants. These tests have important limitations, and current guidelines therefore recommend their use only in…",
+   "category": "DVT / PE",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://doi.org/10.1016/j.jtha.2026.12.005",
+   "documents": [
+    {
+     "url": "https://doi.org/10.1016/j.jtha.2026.12.005",
+     "label": "Journal article (J Thromb Haemost)",
+     "lastModified": "2026-12-23T00:00:00.000Z",
+     "size": null
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43234159/",
+     "label": "PubMed abstract",
+     "lastModified": "2026-12-23T00:00:00.000Z",
+     "size": null
+    }
+   ],
+   "lastPublished": "2026-12-23T00:00:00.000Z",
+   "population": "Adult",
+   "publishedIn": "J Thromb Haemost",
+   "versionKey": "10.1016/j.jtha.2026.12.005",
+   "fingerprint": "6c8529b03231",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
+  },
+  {
    "id": "rebelem:16102",
    "source": "rebelem",
    "title": "External Validation of Pittsburgh Cardiac Arrest Category (PCAC) Illness Severity Score",
@@ -14847,15 +15100,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/suspected-long-bone-open-fracture-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2025-03-01T00:00:00.000Z",
+     "lastModified": "2026-12-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2025-03-01T00:00:00.000Z",
+   "lastPublished": "2026-12-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "76bece9181b6",
+   "fingerprint": "1a711ff2e24d",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "chop:child-suspected-pelvis-fracture-clinical-pathway",
@@ -17352,52 +17605,52 @@
    "lastChanged": "2026-11-04T14:10:08.265Z"
   },
   {
-   "id": "acc-aha:j-jacc-2024-02-014",
+   "id": "acc-aha:j-jacc-2026-10-060",
    "source": "acc-aha",
-   "title": "Hypertrophic Cardiomyopathy (2024)",
-   "summary": "2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy",
+   "title": "Hypertrophic Cardiomyopathy [Reaffirmed] (2026)",
+   "summary": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy [Reaffirmed]",
    "category": "Cardiology",
    "settings": [],
    "emRelevant": false,
-   "sourceUrl": "https://www.jacc.org/doi/10.1016/j.jacc.2024.02.014",
+   "sourceUrl": "https://www.jacc.org/doi/10.1016/j.jacc.2026.10.060",
    "documents": [
     {
-     "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.02.014",
+     "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.10.060",
      "label": "Full guideline (JACC)",
-     "lastModified": "2024-01-01T00:00:00.000Z",
+     "lastModified": "2026-01-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2024-01-01T00:00:00.000Z",
+   "lastPublished": "2026-01-01T00:00:00.000Z",
    "population": "Adult",
-   "fingerprint": "931f2ffe925b",
-   "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "fingerprint": "afea28dbc9b7",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
-   "id": "chop:persistent-hypoglycemia-newborn-niicu-clinical-pathway",
+   "id": "chop:hypoglycemia-greater-than-48-hrs-after-birth-clinical-pathway",
    "source": "chop",
-   "title": "Hypoglycemia, Persistent, Newborn",
-   "summary": "N/IICU Clinical Pathway for Evaluation/Treatment",
-   "category": "Neonatal",
+   "title": "Hypoglycemia > 48 hrs After Birth",
+   "summary": "N/IICU Clinical Pathway for Evaluation/Treatment of Hypoglycemia > 48 hrs After Birth",
+   "category": "Endocrine & Metabolic",
    "settings": [
     "NICU"
    ],
    "emRelevant": false,
-   "sourceUrl": "https://www.chop.edu/clinical-pathway/persistent-hypoglycemia-newborn-niicu-clinical-pathway",
+   "sourceUrl": "https://www.chop.edu/clinical-pathway/hypoglycemia-greater-than-48-hrs-after-birth-clinical-pathway",
    "documents": [
     {
-     "url": "https://www.chop.edu/clinical-pathway/persistent-hypoglycemia-newborn-niicu-clinical-pathway",
+     "url": "https://www.chop.edu/clinical-pathway/hypoglycemia-greater-than-48-hrs-after-birth-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2023-05-01T00:00:00.000Z",
+     "lastModified": "2026-12-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2023-05-01T00:00:00.000Z",
+   "lastPublished": "2026-12-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "9d70d4631aa6",
-   "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "fingerprint": "6aae88cd7e17",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "nch:hypoxic-ischemic-encephalopathy",
@@ -17423,31 +17676,6 @@
    "fingerprint": "394a2a034737",
    "firstSeen": "2026-11-04T14:10:08.265Z",
    "lastChanged": "2026-11-04T14:10:08.265Z"
-  },
-  {
-   "id": "chop:therapeutic-hypothermia-hypoxic-ischemic-encephalopathy-hie-clinical-pathway",
-   "source": "chop",
-   "title": "Hypoxic-Ischemic Encephalopathy (HIE)",
-   "summary": "ICU Clinical Pathway for Neonates at Risk for",
-   "category": "Neurology",
-   "settings": [
-    "ICU"
-   ],
-   "emRelevant": false,
-   "sourceUrl": "https://www.chop.edu/clinical-pathway/therapeutic-hypothermia-hypoxic-ischemic-encephalopathy-hie-clinical-pathway",
-   "documents": [
-    {
-     "url": "https://www.chop.edu/clinical-pathway/therapeutic-hypothermia-hypoxic-ischemic-encephalopathy-hie-clinical-pathway",
-     "label": "Pathway (web)",
-     "lastModified": "2025-05-01T00:00:00.000Z",
-     "size": null
-    }
-   ],
-   "lastPublished": "2025-05-01T00:00:00.000Z",
-   "population": "Pediatric",
-   "fingerprint": "86220393d79a",
-   "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
   },
   {
    "id": "rebelem:15014",
@@ -18156,6 +18384,33 @@
    "lastChanged": "2026-11-04T14:10:08.265Z"
   },
   {
+   "id": "chop:intrathecal-baclofen-pump-related-overdose-or-withdrawal-clinical-pathway",
+   "source": "chop",
+   "title": "Intrathecal Baclofen Pump-Related Overdose or Withdrawal",
+   "summary": "Emergency Department, Inpatient and ICU Clinical Pathway for Management of Children with Intrathecal Baclofen Pump-Related Overdose or Withdrawal",
+   "category": "Toxicology",
+   "settings": [
+    "ED",
+    "ICU",
+    "IP"
+   ],
+   "emRelevant": true,
+   "sourceUrl": "https://www.chop.edu/clinical-pathway/intrathecal-baclofen-pump-related-overdose-or-withdrawal-clinical-pathway",
+   "documents": [
+    {
+     "url": "https://www.chop.edu/clinical-pathway/intrathecal-baclofen-pump-related-overdose-or-withdrawal-clinical-pathway",
+     "label": "Pathway (web)",
+     "lastModified": null,
+     "size": null
+    }
+   ],
+   "lastPublished": null,
+   "population": "Pediatric",
+   "fingerprint": "826185725918",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
+  },
+  {
    "id": "rebelem:17013",
    "source": "rebelem",
    "title": "Intubation in Surgical Patients: VL vs DL",
@@ -18775,15 +19030,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/laceration-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2024-11-01T00:00:00.000Z",
+     "lastModified": "2026-12-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2024-11-01T00:00:00.000Z",
+   "lastPublished": "2026-12-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "58d548277872",
+   "fingerprint": "526a3729a384",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "nch:lactation-milestones",
@@ -18892,33 +19147,10 @@
    "lastChanged": "2026-11-06T15:56:36.126Z"
   },
   {
-   "id": "acc-aha:j-jacc-2013-11-003",
-   "source": "acc-aha",
-   "title": "Lifestyle Management to Reduce Cardiovascular Risk (2013)",
-   "summary": "2013 AHA/ACC Guideline on Lifestyle Management to Reduce Cardiovascular Risk",
-   "category": "Cardiology",
-   "settings": [],
-   "emRelevant": false,
-   "sourceUrl": "https://www.jacc.org/doi/10.1016/j.jacc.2013.11.003",
-   "documents": [
-    {
-     "url": "https://www.jacc.org/doi/10.1016/j.jacc.2013.11.003",
-     "label": "Full guideline (JACC)",
-     "lastModified": "2013-01-01T00:00:00.000Z",
-     "size": null
-    }
-   ],
-   "lastPublished": "2013-01-01T00:00:00.000Z",
-   "population": "Adult",
-   "fingerprint": "178781ab9045",
-   "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
-  },
-  {
    "id": "chop:lipid-screening-clinical-pathway",
    "source": "chop",
    "title": "Lipid Screening",
-   "summary": "Primary Care Clinical Pathway for Lipid Screening in Children",
+   "summary": "Primary Care Clinical Pathway for Lipid Screening in Children Goals and Metrics",
    "category": "Endocrine & Metabolic",
    "settings": [
     "OP"
@@ -18929,15 +19161,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/lipid-screening-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": null,
+     "lastModified": "2026-12-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": null,
+   "lastPublished": "2026-12-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "1e65d37c92c7",
+   "fingerprint": "953ac0bebe7f",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "rebelem:14884",
@@ -19097,23 +19329,23 @@
    "lastChanged": "2026-11-05T06:43:28.444Z"
   },
   {
-   "id": "idsa:ciab049",
+   "id": "idsa:ciaa1215",
    "source": "idsa",
    "title": "Lyme Disease (2020)",
    "summary": "This evidence-based clinical practice guideline for the prevention, diagnosis, and treatment of Lyme disease was developed by a multidisciplinary panel representing the Infectious Diseases Society of America (IDSA), the American Academy of Neurology (AAN), and the American College of Rheumatology (ACR). The scope of this guideline includes prevention of Lyme disease, and the diagnosis and treatment of Lyme…",
    "category": "Infectious Disease",
    "settings": [],
    "emRelevant": true,
-   "sourceUrl": "https://doi.org/10.1093/cid/ciab049",
+   "sourceUrl": "https://doi.org/10.1093/cid/ciaa1215",
    "documents": [
     {
-     "url": "https://doi.org/10.1093/cid/ciab049",
+     "url": "https://doi.org/10.1093/cid/ciaa1215",
      "label": "Journal article (Clin Infect Dis)",
      "lastModified": "2021-01-01T00:00:00.000Z",
      "size": null
     },
     {
-     "url": "https://pubmed.ncbi.nlm.nih.gov/33483734/",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33417672/",
      "label": "PubMed abstract",
      "lastModified": "2021-01-01T00:00:00.000Z",
      "size": null
@@ -19122,11 +19354,11 @@
    "lastPublished": "2021-01-01T00:00:00.000Z",
    "population": "Adult",
    "publishedIn": "Clin Infect Dis",
-   "versionKey": "10.1093/cid/ciab049",
+   "versionKey": "10.1093/cid/ciaa1215",
    "fullTitle": "Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA), American Academy of Neurology (AAN), and American College of Rheumatology (ACR): 2020 Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease",
-   "fingerprint": "05402cf5654d",
-   "firstSeen": "2026-11-05T06:56:34.517Z",
-   "lastChanged": "2026-11-06T14:55:51.502Z"
+   "fingerprint": "7764383432b4",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "chop:management-infants-lymphatic-disorders-clinical-pathway",
@@ -19485,6 +19717,38 @@
    "lastChanged": "2026-11-06T14:55:51.502Z"
   },
   {
+   "id": "vte:j-chest-2026-11-048",
+   "source": "vte",
+   "title": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy",
+   "summary": "The American College of Chest Physicians (CHEST) Clinical Practice Guideline on the Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients taking Oral Anticoagulant Therapy addresses 8 Patient, Intervention, Comparator, Outcome (PICO) questions relating to the management of such patients. This guideline aims to inform management of patients receiving a vitamin K antagonist (VKA) or a…",
+   "category": "DVT / PE",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://doi.org/10.1016/j.chest.2026.11.048",
+   "documents": [
+    {
+     "url": "https://doi.org/10.1016/j.chest.2026.11.048",
+     "label": "Journal article (Chest)",
+     "lastModified": "2026-12-22T00:00:00.000Z",
+     "size": null
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228259/",
+     "label": "PubMed abstract",
+     "lastModified": "2026-12-22T00:00:00.000Z",
+     "size": null
+    }
+   ],
+   "lastPublished": "2026-12-22T00:00:00.000Z",
+   "population": "Adult",
+   "publishedIn": "Chest",
+   "versionKey": "10.1016/j.chest.2026.11.048",
+   "fullTitle": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline",
+   "fingerprint": "aff743635f5d",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
+  },
+  {
    "id": "rebelem:16448",
    "source": "rebelem",
    "title": "Managing Pain in the Elderly: Acetaminophen VS. Hydromorphone",
@@ -19651,6 +19915,62 @@
    "fingerprint": "424e6133bd11",
    "firstSeen": "2026-11-06T15:56:36.126Z",
    "lastChanged": "2026-11-06T15:56:36.126Z"
+  },
+  {
+   "id": "rebelem:22036",
+   "source": "rebelem",
+   "title": "MDCalc Wars — Pharyngitis: Centor vs. FeverPAIN — Which Score Gets It Right?",
+   "summary": "Comparing acute pharyngitis risk stratification tools, this REBEL EM review breaks down the Centor and FeverPAIN scores. Learn how these clinical criteria guide testing decisions, support antibiotic stewardship, and improve patient management.",
+   "category": "ENT & Ophthalmology",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://rebelem.com/mdcalc-wars-pharyngitis-centor-vs-feverpain-which-score-gets-it-right/",
+   "documents": [
+    {
+     "url": "https://rebelem.com/mdcalc-wars-pharyngitis-centor-vs-feverpain-which-score-gets-it-right/",
+     "label": "RebelEM post",
+     "lastModified": "2026-11-30T07:00:23.000Z",
+     "size": null,
+     "access": "free"
+    }
+   ],
+   "lastPublished": "2026-11-30T07:00:23.000Z",
+   "population": null,
+   "versionKey": "wp:22036",
+   "kind": "discussion",
+   "wpId": 22036,
+   "wpApi": "https://rebelem.com/wp-json/wp/v2/posts",
+   "fingerprint": "df0cbab5cb39",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
+  },
+  {
+   "id": "rebelem:22221",
+   "source": "rebelem",
+   "title": "MDCalc Wars — Suicide Screening in the ED: ED-SAFE PSS-3 vs. C-SSRS",
+   "summary": "Emergency department patients presenting with nonpsychiatric complaints may still carry significant suicide risk that universal screening can uncover. Compare the brief ED-SAFE PSS-3 and the structured C-SSRS to see how each tool identifies at-risk patients, stratifies risk, and guides essential safety interventions",
+   "category": "Behavioral Health",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://rebelem.com/suicide-screening-ed-ed-safe-pss-3-vs-c-ssrs/",
+   "documents": [
+    {
+     "url": "https://rebelem.com/suicide-screening-ed-ed-safe-pss-3-vs-c-ssrs/",
+     "label": "RebelEM post",
+     "lastModified": "2026-12-28T07:00:07.000Z",
+     "size": null,
+     "access": "free"
+    }
+   ],
+   "lastPublished": "2026-12-28T07:00:07.000Z",
+   "population": null,
+   "versionKey": "wp:22221",
+   "kind": "discussion",
+   "wpId": 22221,
+   "wpApi": "https://rebelem.com/wp-json/wp/v2/posts",
+   "fingerprint": "ddba6e8b931d",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "rebelem:21107",
@@ -20729,6 +21049,31 @@
    "lastChanged": "2026-11-06T14:55:51.502Z"
   },
   {
+   "id": "chop:neonatal-encephalopathy-suspected-hypoxic-ischemic-encephalopathy-clinical-pathway",
+   "source": "chop",
+   "title": "Neonatal Encephalopathy/Suspected Hypoxic-Ischemic Encephalopathy (HIE)",
+   "summary": "N/IICU Clinical Pathway for Neonatal Encephalopathy/",
+   "category": "Neurology",
+   "settings": [
+    "NICU"
+   ],
+   "emRelevant": false,
+   "sourceUrl": "https://www.chop.edu/clinical-pathway/neonatal-encephalopathy-suspected-hypoxic-ischemic-encephalopathy-clinical-pathway",
+   "documents": [
+    {
+     "url": "https://www.chop.edu/clinical-pathway/neonatal-encephalopathy-suspected-hypoxic-ischemic-encephalopathy-clinical-pathway",
+     "label": "Pathway (web)",
+     "lastModified": "2026-12-01T00:00:00.000Z",
+     "size": null
+    }
+   ],
+   "lastPublished": "2026-12-01T00:00:00.000Z",
+   "population": "Pediatric",
+   "fingerprint": "03536828f7dd",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
+  },
+  {
    "id": "resus:j-resuscitation-2020-09-015",
    "source": "resus",
    "title": "Neonatal Life Support 2020 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science With Treatment Recommendations",
@@ -21429,6 +21774,12 @@
    "sourceUrl": "https://doi.org/10.1097/ta.0000000000001350",
    "documents": [
     {
+     "url": "https://journals.lww.com/jtrauma/Fulltext/2017/03000/Operative_fixation_of_rib_fractures_after_blunt.25.aspx",
+     "label": "Free full text",
+     "lastModified": "2017-03-01T00:00:00.000Z",
+     "size": null
+    },
+    {
      "url": "https://doi.org/10.1097/ta.0000000000001350",
      "label": "Journal article (J Trauma Acute Care Surg)",
      "lastModified": "2017-03-01T00:00:00.000Z",
@@ -22024,15 +22375,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/pancreatitis-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2025-03-01T00:00:00.000Z",
+     "lastModified": "2026-12-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2025-03-01T00:00:00.000Z",
+   "lastPublished": "2026-12-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "028e43b2a5d7",
+   "fingerprint": "7fddbb02d12b",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "acc-aha:cir-0000000000001380",
@@ -23411,8 +23762,8 @@
   {
    "id": "chop:pharyngitis-clinical-pathway",
    "source": "chop",
-   "title": "Pharyngitis, Peritonsillar Abscess (PTA)",
-   "summary": "Emergency Department and Inpatient Clinical Pathway for Evaluation/Treatment of Children with Suspected Pharyngitis or Peritonsillar Abscess (PTA)",
+   "title": "Pharyngitis, Peritonsillar Abscess (PTA) Primary Care",
+   "summary": "Primary Care, Emergency Department and Inpatient Clinical Pathway for Evaluation/Treatment of Children with Suspected Pharyngitis or Peritonsillar Abscess (PTA)",
    "category": "ENT & Ophthalmology",
    "settings": [
     "ED",
@@ -23424,15 +23775,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/pharyngitis-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2025-03-01T00:00:00.000Z",
+     "lastModified": "2026-12-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2025-03-01T00:00:00.000Z",
+   "lastPublished": "2026-12-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "2e1bff5bebf4",
+   "fingerprint": "fc2d1a7cfaa6",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "aliem:74812",
@@ -24119,29 +24470,6 @@
    "lastChanged": "2026-11-06T14:55:51.502Z"
   },
   {
-   "id": "acc-aha:j-jacc-2011-02-005",
-   "source": "acc-aha",
-   "title": "Prevention of Cardiovascular Disease in Women—2011 Update",
-   "summary": "Effectiveness-Based Guidelines for the Prevention of Cardiovascular Disease in Women—2011 Update",
-   "category": "Cardiology",
-   "settings": [],
-   "emRelevant": false,
-   "sourceUrl": "https://www.jacc.org/doi/10.1016/j.jacc.2011.02.005",
-   "documents": [
-    {
-     "url": "https://www.jacc.org/doi/10.1016/j.jacc.2011.02.005",
-     "label": "Full guideline (JACC)",
-     "lastModified": "2011-01-01T00:00:00.000Z",
-     "size": null
-    }
-   ],
-   "lastPublished": "2011-01-01T00:00:00.000Z",
-   "population": "Adult",
-   "fingerprint": "6da6ff73f35d",
-   "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:51:31.764Z"
-  },
-  {
    "id": "trauma:ta-0000000000001025",
    "source": "trauma",
    "title": "Prevention of fall-related injuries in the elderly",
@@ -24180,27 +24508,27 @@
    "lastChanged": "2026-11-06T14:55:51.502Z"
   },
   {
-   "id": "acc-aha:j-jacc-2019-03-010",
+   "id": "acc-aha:j-jacc-2026-08-038",
    "source": "acc-aha",
-   "title": "Primary Prevention of Cardiovascular Disease (2019)",
-   "summary": "2019 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease",
+   "title": "Primary Prevention of Cardiovascular Disease (2026)",
+   "summary": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease",
    "category": "Cardiology",
    "settings": [],
    "emRelevant": false,
-   "sourceUrl": "https://www.jacc.org/doi/10.1016/j.jacc.2019.03.010",
+   "sourceUrl": "https://www.jacc.org/doi/10.1016/j.jacc.2026.08.038",
    "documents": [
     {
-     "url": "https://www.jacc.org/doi/10.1016/j.jacc.2019.03.010",
+     "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.08.038",
      "label": "Full guideline (JACC)",
-     "lastModified": "2019-01-01T00:00:00.000Z",
+     "lastModified": "2026-01-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2019-01-01T00:00:00.000Z",
+   "lastPublished": "2026-01-01T00:00:00.000Z",
    "population": "Adult",
-   "fingerprint": "b642a1ffe132",
-   "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "fingerprint": "8093721c2e97",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "nch:procedural-sedation",
@@ -29901,6 +30229,34 @@
    "lastChanged": "2026-11-06T15:56:36.126Z"
   },
   {
+   "id": "rebelem:22013",
+   "source": "rebelem",
+   "title": "REBEL Core Cast: When Metformin Turns Toxic — Metformin-Associated Lactic Acidosis",
+   "summary": "Metformin-associated lactic acidosis can present with nonspecific symptoms, severe metabolic acidosis, and elevated lactate. This REBEL EM review covers recognition, diagnosis, supportive care, and when to consider hemodialysis.",
+   "category": "Toxicology",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://rebelem.com/rebel-core-cast-when-metformin-turns-toxic-metformin-associated-lactic-acidosis/",
+   "documents": [
+    {
+     "url": "https://rebelem.com/rebel-core-cast-when-metformin-turns-toxic-metformin-associated-lactic-acidosis/",
+     "label": "RebelEM post",
+     "lastModified": "2026-12-21T07:00:51.000Z",
+     "size": null,
+     "access": "free"
+    }
+   ],
+   "lastPublished": "2026-12-21T07:00:51.000Z",
+   "population": null,
+   "versionKey": "wp:22013",
+   "kind": "discussion",
+   "wpId": 22013,
+   "wpApi": "https://rebelem.com/wp-json/wp/v2/posts",
+   "fingerprint": "1ab83c4ecf20",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
+  },
+  {
    "id": "rebelem:15506",
    "source": "rebelem",
    "title": "REBEL Crit Cast Ep5.0 – Conquering Congenital Cardiac Lesions",
@@ -30039,6 +30395,62 @@
    "fingerprint": "dbc6600d06ed",
    "firstSeen": "2026-11-06T15:56:36.126Z",
    "lastChanged": "2026-11-06T15:56:36.126Z"
+  },
+  {
+   "id": "rebelem:22025",
+   "source": "rebelem",
+   "title": "REBEL MIND – Adaptive Archetypes: Part 1",
+   "summary": "Welcome back to Rebel MIND, the podcast where we sharpen the person behind the practitioner. This series emphasizes productivity, provider performance, and team optimization to ensure we are at our best during high-pressure situations. In the first of a two-part series, Drs. Mark Ramzy and Kim Bambach are joined by Drs. Maureen Aiad and Amil Badoolah to explore six clinician archetypes,…",
+   "category": "General",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://rebelem.com/rebel-mind-adaptive-archetypes-part-1/",
+   "documents": [
+    {
+     "url": "https://rebelem.com/rebel-mind-adaptive-archetypes-part-1/",
+     "label": "RebelEM post",
+     "lastModified": "2026-11-02T06:00:41.000Z",
+     "size": null,
+     "access": "free"
+    }
+   ],
+   "lastPublished": "2026-11-02T06:00:41.000Z",
+   "population": null,
+   "versionKey": "wp:22025",
+   "kind": "discussion",
+   "wpId": 22025,
+   "wpApi": "https://rebelem.com/wp-json/wp/v2/posts",
+   "fingerprint": "25d2a14dabd0",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
+  },
+  {
+   "id": "rebelem:22151",
+   "source": "rebelem",
+   "title": "REBEL MIND – Adaptive Archetypes: Part 2",
+   "summary": "Welcome back to Rebel MIND, the podcast where we sharpen the person behind the practitioner. This series emphasizes productivity, provider performance, and team optimization to ensure we are at our best during high-pressure situations. In the first of a two-part series, Drs. Mark Ramzy and Kim Bambach are joined by Drs. Maureen Aiad and Amil Badoolah to explore six clinician archetypes,…",
+   "category": "General",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://rebelem.com/rebel-mind-adaptive-archetypes-part-2/",
+   "documents": [
+    {
+     "url": "https://rebelem.com/rebel-mind-adaptive-archetypes-part-2/",
+     "label": "RebelEM post",
+     "lastModified": "2026-12-07T06:00:08.000Z",
+     "size": null,
+     "access": "free"
+    }
+   ],
+   "lastPublished": "2026-12-07T06:00:08.000Z",
+   "population": null,
+   "versionKey": "wp:22151",
+   "kind": "discussion",
+   "wpId": 22151,
+   "wpApi": "https://rebelem.com/wp-json/wp/v2/posts",
+   "fingerprint": "5968ff2cf028",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "rebelem:20998",
@@ -33347,15 +33759,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/sexually-transmitted-infections-sti-adolescents-emergency-primary-care-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2025-12-01T00:00:00.000Z",
+     "lastModified": "2026-12-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2025-12-01T00:00:00.000Z",
+   "lastPublished": "2026-12-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "ed1c8072739d",
+   "fingerprint": "bfa91d7f011e",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "rebelem:16447",
@@ -35262,36 +35674,36 @@
    "lastChanged": "2026-11-06T15:56:36.126Z"
   },
   {
-   "id": "acc-aha:str-0000000000000407",
+   "id": "acc-aha:str-0000000000000541",
    "source": "acc-aha",
-   "title": "Spontaneous Intracerebral Hemorrhage (2022 AHA)",
-   "summary": "Stroke, 2022",
+   "title": "Spontaneous Intracerebral Hemorrhage (2026 AHA)",
+   "summary": "The \"2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage\" replaces the \"2022 Guideline for the Management of Spontaneous Intracerebral Hemorrhage.\" This updated guideline is intended to provide a comprehensive, up-to-date, evidence-based set of recommendations, advising management from prehospital evaluation through acute treatment and early in-hospital management of complications, and…",
    "category": "Neurology",
    "settings": [],
    "emRelevant": true,
-   "sourceUrl": "https://doi.org/10.1161/str.0000000000000407",
+   "sourceUrl": "https://doi.org/10.1161/str.0000000000000541",
    "documents": [
     {
-     "url": "https://doi.org/10.1161/str.0000000000000407",
+     "url": "https://doi.org/10.1161/str.0000000000000541",
      "label": "Journal article (Stroke)",
-     "lastModified": "2022-05-17T00:00:00.000Z",
+     "lastModified": "2026-12-17T00:00:00.000Z",
      "size": null
     },
     {
-     "url": "https://pubmed.ncbi.nlm.nih.gov/35579034/",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43202381/",
      "label": "PubMed abstract",
-     "lastModified": "2022-05-17T00:00:00.000Z",
+     "lastModified": "2026-12-17T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2022-05-17T00:00:00.000Z",
+   "lastPublished": "2026-12-17T00:00:00.000Z",
    "population": "Adult",
    "publishedIn": "Stroke",
-   "versionKey": "10.1161/str.0000000000000407",
-   "fullTitle": "2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association",
-   "fingerprint": "81b1e19ce826",
-   "firstSeen": "2026-11-05T06:56:34.517Z",
-   "lastChanged": "2026-11-06T14:55:51.502Z"
+   "versionKey": "10.1161/str.0000000000000541",
+   "fullTitle": "2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association",
+   "fingerprint": "bb2dd0c6cb0b",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "rebelem:15807",
@@ -36363,6 +36775,34 @@
    "fingerprint": "24818a47be9c",
    "firstSeen": "2026-11-06T15:56:36.126Z",
    "lastChanged": "2026-11-06T15:56:36.126Z"
+  },
+  {
+   "id": "rebelem:21813",
+   "source": "rebelem",
+   "title": "Targeted Mild Hypercapnia and Right Ventricular Function After OHCA",
+   "summary": "The TAME trial was an 2023 RCT that assessed neurologic outcomes with targeted mild hypercapnia vs normocapnia in patients with out-of-hospital cardiac arrest (OHCA) who achieved return of spontaneous circulation (ROSC) given data suggesting that mild hypercapnia may increase cerebral perfusion. In patients with OHCA who achieved ROSC, does targeted mild hypercapnia confer RV dysfunction?",
+   "category": "Resuscitation & Critical Care",
+   "settings": [],
+   "emRelevant": true,
+   "sourceUrl": "https://rebelem.com/hypercapnia-on-rv/",
+   "documents": [
+    {
+     "url": "https://rebelem.com/hypercapnia-on-rv/",
+     "label": "RebelEM post",
+     "lastModified": "2026-11-16T07:00:57.000Z",
+     "size": null,
+     "access": "free"
+    }
+   ],
+   "lastPublished": "2026-11-16T07:00:57.000Z",
+   "population": null,
+   "versionKey": "wp:21813",
+   "kind": "discussion",
+   "wpId": 21813,
+   "wpApi": "https://rebelem.com/wp-json/wp/v2/posts",
+   "fingerprint": "3ece8b4f9542",
+   "firstSeen": "2027-01-01T17:24:15.656Z",
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "aliem:68682",
@@ -39781,15 +40221,15 @@
     {
      "url": "https://www.chop.edu/clinical-pathway/trauma-resuscitation-clinical-pathway",
      "label": "Pathway (web)",
-     "lastModified": "2025-12-01T00:00:00.000Z",
+     "lastModified": "2026-12-01T00:00:00.000Z",
      "size": null
     }
    ],
-   "lastPublished": "2025-12-01T00:00:00.000Z",
+   "lastPublished": "2026-12-01T00:00:00.000Z",
    "population": "Pediatric",
-   "fingerprint": "3d48dd372cd8",
+   "fingerprint": "f353dd325d3c",
    "firstSeen": "2026-11-05T06:43:28.444Z",
-   "lastChanged": "2026-11-05T06:43:28.444Z"
+   "lastChanged": "2027-01-01T17:24:15.656Z"
   },
   {
    "id": "rebelem:16522",
@@ -39911,6 +40351,12 @@
    "emRelevant": true,
    "sourceUrl": "https://doi.org/10.1007/s12028-026-02601-4",
    "documents": [
+    {
+     "url": "https://europepmc.org/articles/PMC13820244",
+     "label": "Free full text",
+     "lastModified": "2026-09-24T00:00:00.000Z",
+     "size": null
+    },
     {
      "url": "https://doi.org/10.1007/s12028-026-02601-4",
      "label": "Journal article (Neurocrit Care)",
